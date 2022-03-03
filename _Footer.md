@@ -1,1 +1,1 @@
-Thanks!
+(c) Copyright, since 2022 - DEntisT
